@@ -1,0 +1,121 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.app-container {
+  background: #1a1a1a;
+  padding: 40px;
+  width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Input form styling (for NewTodosform) */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input[type="text"] {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #2a2a2a;
+  color: white;
+  outline: none;
+}
+
+input[type="text"]::placeholder {
+  color: #aaa;
+}
+
+button {
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #555;
+}
+
+/* Todo list */
+.list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+/* Each item stacked */
+.todo-item {
+  background: #262626;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;   /* IMPORTANT: makes delete go below */
+  gap: 8px;
+}
+
+/* Checkbox + text */
+.todo-text {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Completed text style */
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #3a1f1f;
+}
+
+.delete-btn:hover {
+  background: #5c1f1f;
+}
+
+/* Credit bottom right */
+.credit {
+  position: fixed;
+  bottom: 15px;
+  right: 20px;
+  font-size: 12px;
+  color: #888;
+}
